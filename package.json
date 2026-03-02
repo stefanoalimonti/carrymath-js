@@ -1,0 +1,43 @@
+{
+  "name": "carrymath",
+  "version": "0.1.0",
+  "description": "Carry arithmetic framework for positional multiplication analysis",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./digits": "./src/digits.js",
+    "./carry": "./src/carry.js",
+    "./matrix": "./src/matrix.js",
+    "./primes": "./src/primes.js",
+    "./covariance": "./src/covariance.js",
+    "./entropy": "./src/entropy.js",
+    "./enumerate": "./src/enumerate.js",
+    "./number_theory": "./src/number_theory.js"
+  },
+  "files": [
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test tests/test_comprehensive.js tests/test_cross_validation.js tests/test_new_modules.js tests/test_shared_vectors.js",
+    "format": "prettier --write src/ tests/",
+    "format:check": "prettier --check src/ tests/"
+  },
+  "keywords": [
+    "carries",
+    "multiplication",
+    "number-theory",
+    "spectral-theory",
+    "covariance"
+  ],
+  "author": "Stefano Alimonti",
+  "license": "MIT",
+  "devDependencies": {
+    "prettier": "^3.8.1"
+  }
+}
